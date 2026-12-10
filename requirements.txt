@@ -1,9 +1,9 @@
-# --- UI (from app.py) ---
+pyhton 3.12
 streamlit>=1.46
 opencv-python
 numpy
 pandas
-ultralytics      # if you use YOLO for plate detection
+ultralytics     
 paddleocr
 paddlepaddle 
 torch
