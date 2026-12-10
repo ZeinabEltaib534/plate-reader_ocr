@@ -1,0 +1,11 @@
+# --- UI (from app.py) ---
+streamlit>=1.46
+opencv-python
+numpy
+pandas
+ultralytics      # if you use YOLO for plate detection
+paddleocr
+paddlepaddle 
+torch
+torchvision
+cvzone
